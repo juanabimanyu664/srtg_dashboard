@@ -1,97 +1,97 @@
 {
-  "generated_at_utc": "2026-11-27T19:36:42Z",
-  "as_of_date": "2026-11-27",
+  "generated_at_utc": "2026-11-30T23:36:20Z",
+  "as_of_date": "2026-11-30",
   "holdings": [
     {
       "ticker": "TBIG",
       "company": "PT Tower Bersama Infrastructure Tbk",
-      "price_idr": NaN,
+      "price_idr": 1320.0,
       "shares_outstanding_bn": 22.59,
       "stake_pct": 31.62,
-      "market_cap_idr_bn": NaN,
-      "stake_value_idr_bn": NaN,
+      "market_cap_idr_bn": 29818.8,
+      "stake_value_idr_bn": 9428.7,
       "as_of": "2026-08-14",
-      "pct_of_nav": NaN
+      "pct_of_nav": 15.04
     },
     {
       "ticker": "MDKA",
       "company": "PT Merdeka Copper Gold Tbk",
-      "price_idr": NaN,
+      "price_idr": 2050.0,
       "shares_outstanding_bn": 24.42,
       "stake_pct": 19.37,
-      "market_cap_idr_bn": NaN,
-      "stake_value_idr_bn": NaN,
+      "market_cap_idr_bn": 50061.0,
+      "stake_value_idr_bn": 9696.82,
       "as_of": "2026-08-13",
-      "pct_of_nav": NaN
+      "pct_of_nav": 15.47
     },
     {
       "ticker": "ADRO",
       "company": "PT Alamtri Resources Indonesia Tbk",
-      "price_idr": NaN,
+      "price_idr": 2470.0,
       "shares_outstanding_bn": 28.8,
       "stake_pct": 16.52,
-      "market_cap_idr_bn": NaN,
-      "stake_value_idr_bn": NaN,
+      "market_cap_idr_bn": 71136.0,
+      "stake_value_idr_bn": 11751.67,
       "as_of": "2026-08-13",
-      "pct_of_nav": NaN
+      "pct_of_nav": 18.75
     },
     {
       "ticker": "AADI",
       "company": "PT Adaro Andalan Indonesia Tbk",
-      "price_idr": NaN,
+      "price_idr": 10550.0,
       "shares_outstanding_bn": 7.79,
       "stake_pct": 15.18,
-      "market_cap_idr_bn": NaN,
-      "stake_value_idr_bn": NaN,
+      "market_cap_idr_bn": 82184.5,
+      "stake_value_idr_bn": 12475.61,
       "as_of": "2026-08-13",
-      "pct_of_nav": NaN
+      "pct_of_nav": 19.9
     },
     {
       "ticker": "MPMX",
       "company": "PT Mitra Pinasthika Mustika Tbk",
-      "price_idr": NaN,
+      "price_idr": 1060.0,
       "shares_outstanding_bn": 4.39,
       "stake_pct": 57.67,
-      "market_cap_idr_bn": NaN,
-      "stake_value_idr_bn": NaN,
+      "market_cap_idr_bn": 4653.4,
+      "stake_value_idr_bn": 2683.62,
       "as_of": "2026-08-16",
-      "pct_of_nav": NaN
+      "pct_of_nav": 4.28
     },
     {
       "ticker": "AGII",
       "company": "PT Samator Indo Gas Tbk",
-      "price_idr": NaN,
+      "price_idr": 3400.0,
       "shares_outstanding_bn": 3.07,
       "stake_pct": 10,
-      "market_cap_idr_bn": NaN,
-      "stake_value_idr_bn": NaN,
+      "market_cap_idr_bn": 10438.0,
+      "stake_value_idr_bn": 1043.8,
       "as_of": "2026-08-13",
-      "pct_of_nav": NaN
+      "pct_of_nav": 1.67
     },
     {
       "ticker": "NRCA",
       "company": "PT Nusa Raya Cipta Tbk",
-      "price_idr": NaN,
+      "price_idr": 414.0,
       "shares_outstanding_bn": 2.5,
       "stake_pct": 5.98,
-      "market_cap_idr_bn": NaN,
-      "stake_value_idr_bn": NaN,
+      "market_cap_idr_bn": 1035.0,
+      "stake_value_idr_bn": 61.89,
       "as_of": "2026-08-14",
-      "pct_of_nav": NaN
+      "pct_of_nav": 0.1
     }
   ],
-  "total_stake_value_idr_bn": NaN,
+  "total_stake_value_idr_bn": 47142.1,
   "non_listed_investment_idr_bn": 15469.238,
   "non_listed_investment_note": "User estimate for unlisted holdings (Brawijaya Hospital, ZAP, Xurya, Forest Carbon, MGM Bosco, BDIA/Digital Realty JV, Sihayo Gold, Interra Resources, PALM stake, etc.) -- not company-disclosed.",
   "debt_idr_bn": 795.96,
   "debt_as_of": "2026-08-17",
   "cash_idr_bn": 870.895,
   "cash_as_of": "2026-08-13",
-  "nav_idr_bn": NaN,
+  "nav_idr_bn": 62686.28,
   "srtg_shares_outstanding_bn": 13.55,
-  "nav_per_share_idr": NaN,
-  "srtg_price_idr": NaN,
-  "srtg_market_cap_idr_bn": NaN,
-  "discount_to_nav_pct": NaN,
+  "nav_per_share_idr": 4626.29,
+  "srtg_price_idr": 1725.0,
+  "srtg_market_cap_idr_bn": 23373.75,
+  "discount_to_nav_pct": 62.71,
   "jci_idx": NaN
 }
