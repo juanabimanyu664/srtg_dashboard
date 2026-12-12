@@ -1,97 +1,97 @@
 {
-  "generated_at_utc": "2026-12-11T03:45:23Z",
-  "as_of_date": "2026-12-10",
+  "generated_at_utc": "2026-12-12T03:38:41Z",
+  "as_of_date": "2026-12-11",
   "holdings": [
     {
       "ticker": "TBIG",
       "company": "PT Tower Bersama Infrastructure Tbk",
-      "price_idr": 1450.0,
+      "price_idr": 1465.0,
       "shares_outstanding_bn": 22.59,
       "stake_pct": 31.62,
-      "market_cap_idr_bn": 32755.5,
-      "stake_value_idr_bn": 10357.29,
+      "market_cap_idr_bn": 33094.35,
+      "stake_value_idr_bn": 10464.43,
       "as_of": "2026-08-14",
-      "pct_of_nav": 16.85
+      "pct_of_nav": 17.11
     },
     {
       "ticker": "MDKA",
       "company": "PT Merdeka Copper Gold Tbk",
-      "price_idr": 1990.0,
+      "price_idr": 1975.0,
       "shares_outstanding_bn": 24.42,
       "stake_pct": 19.37,
-      "market_cap_idr_bn": 48595.8,
-      "stake_value_idr_bn": 9413.01,
+      "market_cap_idr_bn": 48229.5,
+      "stake_value_idr_bn": 9342.05,
       "as_of": "2026-08-13",
-      "pct_of_nav": 15.31
+      "pct_of_nav": 15.27
     },
     {
       "ticker": "ADRO",
       "company": "PT Alamtri Resources Indonesia Tbk",
-      "price_idr": 2370.0,
+      "price_idr": 2360.0,
       "shares_outstanding_bn": 28.8,
       "stake_pct": 16.52,
-      "market_cap_idr_bn": 68256.0,
-      "stake_value_idr_bn": 11275.89,
+      "market_cap_idr_bn": 67968.0,
+      "stake_value_idr_bn": 11228.31,
       "as_of": "2026-08-13",
-      "pct_of_nav": 18.34
+      "pct_of_nav": 18.36
     },
     {
       "ticker": "AADI",
       "company": "PT Adaro Andalan Indonesia Tbk",
-      "price_idr": 9350.0,
+      "price_idr": 9125.0,
       "shares_outstanding_bn": 7.79,
       "stake_pct": 15.18,
-      "market_cap_idr_bn": 72836.5,
-      "stake_value_idr_bn": 11056.58,
+      "market_cap_idr_bn": 71083.75,
+      "stake_value_idr_bn": 10790.51,
       "as_of": "2026-08-13",
-      "pct_of_nav": 17.99
+      "pct_of_nav": 17.64
     },
     {
       "ticker": "MPMX",
       "company": "PT Mitra Pinasthika Mustika Tbk",
-      "price_idr": 1065.0,
+      "price_idr": 1060.0,
       "shares_outstanding_bn": 4.39,
       "stake_pct": 57.67,
-      "market_cap_idr_bn": 4675.35,
-      "stake_value_idr_bn": 2696.27,
+      "market_cap_idr_bn": 4653.4,
+      "stake_value_idr_bn": 2683.62,
       "as_of": "2026-08-16",
       "pct_of_nav": 4.39
     },
     {
       "ticker": "AGII",
       "company": "PT Samator Indo Gas Tbk",
-      "price_idr": 3470.0,
+      "price_idr": 3420.0,
       "shares_outstanding_bn": 3.07,
       "stake_pct": 10,
-      "market_cap_idr_bn": 10652.9,
-      "stake_value_idr_bn": 1065.29,
+      "market_cap_idr_bn": 10499.4,
+      "stake_value_idr_bn": 1049.94,
       "as_of": "2026-08-13",
-      "pct_of_nav": 1.73
+      "pct_of_nav": 1.72
     },
     {
       "ticker": "NRCA",
       "company": "PT Nusa Raya Cipta Tbk",
-      "price_idr": 406.0,
+      "price_idr": 398.0,
       "shares_outstanding_bn": 2.5,
       "stake_pct": 5.98,
-      "market_cap_idr_bn": 1015.0,
-      "stake_value_idr_bn": 60.7,
+      "market_cap_idr_bn": 995.0,
+      "stake_value_idr_bn": 59.5,
       "as_of": "2026-08-14",
       "pct_of_nav": 0.1
     }
   ],
-  "total_stake_value_idr_bn": 45925.03,
+  "total_stake_value_idr_bn": 45618.37,
   "non_listed_investment_idr_bn": 15469.238,
   "non_listed_investment_note": "User estimate for unlisted holdings (Brawijaya Hospital, ZAP, Xurya, Forest Carbon, MGM Bosco, BDIA/Digital Realty JV, Sihayo Gold, Interra Resources, PALM stake, etc.) -- not company-disclosed.",
   "debt_idr_bn": 795.96,
   "debt_as_of": "2026-08-17",
   "cash_idr_bn": 870.895,
   "cash_as_of": "2026-08-13",
-  "nav_idr_bn": 61469.2,
+  "nav_idr_bn": 61162.54,
   "srtg_shares_outstanding_bn": 13.55,
-  "nav_per_share_idr": 4536.47,
-  "srtg_price_idr": 1715.0,
-  "srtg_market_cap_idr_bn": 23238.25,
-  "discount_to_nav_pct": 62.2,
-  "jci_idx": 5312.35498046875
+  "nav_per_share_idr": 4513.84,
+  "srtg_price_idr": 1685.0,
+  "srtg_market_cap_idr_bn": 22831.75,
+  "discount_to_nav_pct": 62.67,
+  "jci_idx": 5194.490234375
 }
