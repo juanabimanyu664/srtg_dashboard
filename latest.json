@@ -1,97 +1,97 @@
 {
-  "generated_at_utc": "2026-12-12T03:38:41Z",
-  "as_of_date": "2026-12-11",
+  "generated_at_utc": "2026-12-15T07:53:19Z",
+  "as_of_date": "2026-12-14",
   "holdings": [
     {
       "ticker": "TBIG",
       "company": "PT Tower Bersama Infrastructure Tbk",
-      "price_idr": 1465.0,
+      "price_idr": 1490.0,
       "shares_outstanding_bn": 22.59,
       "stake_pct": 31.62,
-      "market_cap_idr_bn": 33094.35,
-      "stake_value_idr_bn": 10464.43,
+      "market_cap_idr_bn": 33659.1,
+      "stake_value_idr_bn": 10643.01,
       "as_of": "2026-08-14",
-      "pct_of_nav": 17.11
+      "pct_of_nav": 17.53
     },
     {
       "ticker": "MDKA",
       "company": "PT Merdeka Copper Gold Tbk",
-      "price_idr": 1975.0,
+      "price_idr": 1885.0,
       "shares_outstanding_bn": 24.42,
       "stake_pct": 19.37,
-      "market_cap_idr_bn": 48229.5,
-      "stake_value_idr_bn": 9342.05,
+      "market_cap_idr_bn": 46031.7,
+      "stake_value_idr_bn": 8916.34,
       "as_of": "2026-08-13",
-      "pct_of_nav": 15.27
+      "pct_of_nav": 14.69
     },
     {
       "ticker": "ADRO",
       "company": "PT Alamtri Resources Indonesia Tbk",
-      "price_idr": 2360.0,
+      "price_idr": 2320.0,
       "shares_outstanding_bn": 28.8,
       "stake_pct": 16.52,
-      "market_cap_idr_bn": 67968.0,
-      "stake_value_idr_bn": 11228.31,
+      "market_cap_idr_bn": 66816.0,
+      "stake_value_idr_bn": 11038.0,
       "as_of": "2026-08-13",
-      "pct_of_nav": 18.36
+      "pct_of_nav": 18.18
     },
     {
       "ticker": "AADI",
       "company": "PT Adaro Andalan Indonesia Tbk",
-      "price_idr": 9125.0,
+      "price_idr": 9075.0,
       "shares_outstanding_bn": 7.79,
       "stake_pct": 15.18,
-      "market_cap_idr_bn": 71083.75,
-      "stake_value_idr_bn": 10790.51,
+      "market_cap_idr_bn": 70694.25,
+      "stake_value_idr_bn": 10731.39,
       "as_of": "2026-08-13",
-      "pct_of_nav": 17.64
+      "pct_of_nav": 17.68
     },
     {
       "ticker": "MPMX",
       "company": "PT Mitra Pinasthika Mustika Tbk",
-      "price_idr": 1060.0,
+      "price_idr": 1065.0,
       "shares_outstanding_bn": 4.39,
       "stake_pct": 57.67,
-      "market_cap_idr_bn": 4653.4,
-      "stake_value_idr_bn": 2683.62,
+      "market_cap_idr_bn": 4675.35,
+      "stake_value_idr_bn": 2696.27,
       "as_of": "2026-08-16",
-      "pct_of_nav": 4.39
+      "pct_of_nav": 4.44
     },
     {
       "ticker": "AGII",
       "company": "PT Samator Indo Gas Tbk",
-      "price_idr": 3420.0,
+      "price_idr": 3500.0,
       "shares_outstanding_bn": 3.07,
       "stake_pct": 10,
-      "market_cap_idr_bn": 10499.4,
-      "stake_value_idr_bn": 1049.94,
+      "market_cap_idr_bn": 10745.0,
+      "stake_value_idr_bn": 1074.5,
       "as_of": "2026-08-13",
-      "pct_of_nav": 1.72
+      "pct_of_nav": 1.77
     },
     {
       "ticker": "NRCA",
       "company": "PT Nusa Raya Cipta Tbk",
-      "price_idr": 398.0,
+      "price_idr": 384.0,
       "shares_outstanding_bn": 2.5,
       "stake_pct": 5.98,
-      "market_cap_idr_bn": 995.0,
-      "stake_value_idr_bn": 59.5,
+      "market_cap_idr_bn": 960.0,
+      "stake_value_idr_bn": 57.41,
       "as_of": "2026-08-14",
-      "pct_of_nav": 0.1
+      "pct_of_nav": 0.09
     }
   ],
-  "total_stake_value_idr_bn": 45618.37,
+  "total_stake_value_idr_bn": 45156.92,
   "non_listed_investment_idr_bn": 15469.238,
   "non_listed_investment_note": "User estimate for unlisted holdings (Brawijaya Hospital, ZAP, Xurya, Forest Carbon, MGM Bosco, BDIA/Digital Realty JV, Sihayo Gold, Interra Resources, PALM stake, etc.) -- not company-disclosed.",
   "debt_idr_bn": 795.96,
   "debt_as_of": "2026-08-17",
   "cash_idr_bn": 870.895,
   "cash_as_of": "2026-08-13",
-  "nav_idr_bn": 61162.54,
+  "nav_idr_bn": 60701.09,
   "srtg_shares_outstanding_bn": 13.55,
-  "nav_per_share_idr": 4513.84,
-  "srtg_price_idr": 1685.0,
-  "srtg_market_cap_idr_bn": 22831.75,
-  "discount_to_nav_pct": 62.67,
-  "jci_idx": 5194.490234375
+  "nav_per_share_idr": 4479.79,
+  "srtg_price_idr": 1700.0,
+  "srtg_market_cap_idr_bn": 23035.0,
+  "discount_to_nav_pct": 62.05,
+  "jci_idx": 5170.5009765625
 }
